@@ -332,7 +332,7 @@ details p{margin:0 0 22px;color:var(--muted);max-width:60ch}
 .cta-head{text-align:center;display:grid;justify-items:center;margin-bottom:52px}
 .cta-head h2{font-size:clamp(48px,8vw,128px);margin:20px 0 22px}
 .cta-head p{color:var(--muted);max-width:52ch;margin:0;font-size:18px}
-.contacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 @media (max-width:1000px){.contacts{grid-template-columns:1fr}}
 @media (max-width:540px){.contacts{grid-template-columns:1fr}}
 .ct{background:var(--ink-2);border-radius:22px;padding:24px;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:12px;min-width:0}
@@ -364,6 +364,7 @@ footer{border-top:1px solid var(--line);padding-block:44px max(44px, calc(env(sa
 .ct:has(a.go){cursor:pointer;transition:box-shadow .2s}.ct:has(a.go):hover{box-shadow:inset 0 0 0 1px var(--gold)}
 .ct .val a{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px;text-decoration-thickness:1.5px}
 .ct .val:has(a){user-select:auto;-webkit-user-select:auto}
+@media (prefers-reduced-motion: no-preference){.split .w{padding-bottom:.24em;margin-bottom:-.24em}.split.wait .w>span{transform:translateY(135%)}.h1 .ln{padding-bottom:.24em;margin-bottom:-.16em}.h1 .ln>span{transform:translateY(135%)}}
 </style>
 </head>
 <body>
@@ -761,6 +762,7 @@ footer{border-top:1px solid var(--line);padding-block:44px max(44px, calc(env(sa
       <p data-rv>On compare votre fiche Google, ou vos réseaux sociaux, à ceux de votre concurrent le plus proche et on vous montre ce qui manque. C'est gratuit, sans engagement, et ça se passe en visio.</p>
     </div>
     <div class="contacts">
+      <div class="ct" data-rv><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3.5h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.6 6.6l1.4-2.3 4.5 1.8V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></svg><div class="mono">Téléphone</div><div class="val" data-contact="tel"></div><a class="copy-btn go" href="tel:+33754925177">Appeler</a></div>
       <div class="ct" data-rv><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><div class="mono">Email</div><div class="val" data-contact="email"></div><button type="button" class="copy-btn" data-copy="email"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg>Copier l'adresse</button></div>
       <div class="ct" data-rv style="--d:.06s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8" fill="currentColor"/></svg><div class="mono">Instagram</div><div class="val" data-contact="insta"></div><a class="copy-btn go" href="https://www.instagram.com/orsaine_studio/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3.5h6.5V10M12.5 3.5 4 12"/></svg>Voir la page Instagram</a></div>
       <div class="ct" data-rv style="--d:.12s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10.5 5-3v9l-5-3z"/></svg><div class="mono">En visio</div><div class="val">20 minutes, quand vous voulez</div><p>On vous présente l'audit en partage d'écran, à l'heure qui vous arrange.</p></div>
@@ -773,13 +775,13 @@ footer{border-top:1px solid var(--line);padding-block:44px max(44px, calc(env(sa
       <div class="eyebrow mono">Informations légales</div>
       <h2 class="h" style="font-size:clamp(28px,3.4vw,40px);margin-top:12px">Mentions légales<span class="dot">.</span></h2>
       <h3>Éditeur du site</h3>
-      <p>Noah Charlier, entrepreneur individuel, exerçant sous le nom commercial Orsaine Studio.<br>Numéro SIRET : en cours d’immatriculation.<br>Email : <a href="mailto:contact@orsaine.com">contact@orsaine.com</a><br>Directeur de la publication : Noah Charlier.</p>
+      <p>Noah Charlier, entrepreneur individuel, exerçant sous le nom commercial Orsaine Studio.<br>Numéro SIRET : en cours d’immatriculation.<br>Email : <a href="mailto:contact@orsaine.com">contact@orsaine.com</a><br>Téléphone : <a href="tel:+33754925177">07 54 92 51 77</a><br>Directeur de la publication : Noah Charlier.</p>
       <h3>Hébergeur</h3>
-      <p>OVH SAS<br>2 rue Kellermann, 59100 Roubaix, France<br>Téléphone : 1007<br>Site : <a href="https://www.ovhcloud.com" target="_blank" rel="noopener">ovhcloud.com</a></p>
+      <p>GitHub, Inc. (service GitHub Pages)<br>88 Colin P Kelly Jr Street, San Francisco, CA 94107, États-Unis<br>Téléphone : +1 877 448 4820<br>Site : <a href="https://github.com" target="_blank" rel="noopener">github.com</a></p>
       <h3>Propriété intellectuelle</h3>
       <p>Les textes, le logo et les visuels de ce site appartiennent à Orsaine Studio. Toute reproduction sans autorisation écrite est interdite.</p>
       <h3>Données personnelles</h3>
-      <p>Ce site ne dépose aucun cookie, n’utilise aucun outil de mesure d’audience et ne contient aucun formulaire. Les polices sont hébergées sur le site lui-même : aucune donnée n’est envoyée à un service tiers lors de votre visite.</p>
+      <p>Ce site ne dépose aucun cookie, n’utilise aucun outil de mesure d’audience et ne contient aucun formulaire. Les polices sont intégrées au site : aucune donnée n’est envoyée à un autre service lors de votre visite. Comme tout hébergeur, GitHub peut conserver des journaux techniques (adresse IP, date de visite) pour la sécurité du service.</p>
       <p>Si vous nous écrivez par email ou sur Instagram, vos messages servent uniquement à vous répondre et ne sont jamais revendus. Vous pouvez demander l’accès, la rectification ou la suppression de vos données à <a href="mailto:contact@orsaine.com">contact@orsaine.com</a>, et saisir la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>) en cas de désaccord.</p>
     </div>
   </div>
@@ -803,8 +805,8 @@ footer{border-top:1px solid var(--line);padding-block:44px max(44px, calc(env(sa
 
 <script>
 /* Coordonnées à remplir : elles s'affichent dans la section Contact. */
-const CONTACT = { tel: "", email: "contact@orsaine.com", insta: "@orsaine_studio", siret: "" };
-const LINKS = { email: "mailto:contact@orsaine.com", insta: "https://www.instagram.com/orsaine_studio/" };
+const CONTACT = { tel: "07 54 92 51 77", email: "contact@orsaine.com", insta: "@orsaine_studio", siret: "" };
+const LINKS = { tel: "tel:+33754925177", email: "mailto:contact@orsaine.com", insta: "https://www.instagram.com/orsaine_studio/" };
 
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
