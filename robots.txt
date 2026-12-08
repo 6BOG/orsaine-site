@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://orsaine.com/sitemap.xml
